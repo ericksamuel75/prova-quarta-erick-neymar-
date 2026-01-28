@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700;900&display=swap');
+
+:root {
+  --roxo: #6a00ff;
+  --rosa: #ff2f92;
+  --laranja: #ff9f1c;
+  --escuro: #0b0b1f;
+  --claro: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(135deg, var(--roxo), var(--rosa), var(--laranja));
+  color: var(--claro);
+  overflow-x: hidden;
+}
+
+/* ========= HERO ========= */
+.hero {
+  min-height: 100vh;
+  padding: 80px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.hero-text h1 {
+  font-size: 4.5rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+.hero-text p {
+  font-size: 1.3rem;
+  margin-top: 20px;
+  opacity: 0.9;
+}
+
+.hero img {
+  width: 350px;
+  border-radius: 25px;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.6);
+}
+
+/* ========= SEÇÕES ========= */
+section {
+  padding: 100px 10%;
+}
+
+h2 {
+  font-size: 3rem;
+  font-weight: 900;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+}
+
+/* ========= SOBRE ========= */
+.sobre {
+  background: var(--escuro);
+  border-top-left-radius: 80px;
+  border-top-right-radius: 80px;
+}
+
+.sobre p {
+  font-size: 1.2rem;
+  max-width: 800px;
+  line-height: 1.8;
+}
+
+/* ========= CARREIRA ========= */
+.carreira {
+  background: linear-gradient(135deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02));
+  backdrop-filter: blur(20px);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 40px;
+}
+
+.card {
+  background: rgba(255,255,255,0.1);
+  padding: 25px;
+  border-radius: 30px;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 25px 60px rgba(0,0,0,0.5);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.card h3 {
+  font-size: 1.5rem;
+  margin: 20px 0 10px;
+}
+
+.card p {
+  opacity: 0.85;
+}
+
+/* ========= GALERIA ========= */
+.galeria {
+  background: linear-gradient(135deg, var(--rosa), var(--laranja));
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.grid img {
+  width: 100%;
+  border-radius: 25px;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.grid img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 25px 60px rgba(0,0,0,0.5);
+}
+
+/* ========= FOOTER ========= */
+footer {
+  background: var(--escuro);
+  text-align: center;
+  padding: 40px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* ========= RESPONSIVO ========= */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: 3.2rem;
+  }
+
+  .hero img {
+    width: 280px;
+  }
+}
